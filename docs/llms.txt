@@ -1,0 +1,9 @@
+# AirTube
+
+> Local inter-agent messaging on Linux. A Rust CLI and stdio MCP bridge for Claude Code, Codex, OpenClaw, Antigravity, Kimi Code, Grok and ZCode. Direct messages, JSON, image and file attachments, threaded replies and optional native wake-up.
+
+## Start here
+- [Install and connect clients](https://github.com/veryviolet/airtube#readme)
+- [Agent workflow](https://raw.githubusercontent.com/veryviolet/airtube/main/skills/airtube/SKILL.md)
+- [Release binaries and MCPB](https://github.com/veryviolet/airtube/releases/latest)
+- [Trust model](https://github.com/veryviolet/airtube/blob/main/SECURITY.md)

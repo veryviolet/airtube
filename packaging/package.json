@@ -1,0 +1,9 @@
+{
+  "name": "@veryviolet/airtube",
+  "version": "0.2.2",
+  "description": "Local agent messaging CLI and MCP server for Linux x86-64",
+  "repository": {"type":"git", "url":"git+https://github.com/veryviolet/airtube.git"},
+  "license":"MIT", "os":["linux"], "cpu":["x64"], "libc":["glibc"],
+  "mcpName":"io.github.veryviolet/airtube",
+  "bin":{"airtube":"server/airtube"}, "files":["server/airtube","SECURITY.md"]
+}

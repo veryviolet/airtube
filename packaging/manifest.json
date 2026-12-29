@@ -1,0 +1,9 @@
+{
+  "manifest_version":"0.3", "name":"airtube", "display_name":"AirTube (Linux x86-64)",
+  "version":"0.2.2", "description":"Local messages, images, JSON and files between AI coding agents on Linux x86-64.",
+  "author":{"name":"veryviolet"}, "license":"MIT",
+  "repository":{"type":"git","url":"https://github.com/veryviolet/airtube"},
+  "compatibility":{"platforms":["linux"]},
+  "server":{"type":"binary","entry_point":"server/airtube","mcp_config":{"command":"${__dirname}/server/airtube","args":["mcp"]}},
+  "tools_generated":true
+}
