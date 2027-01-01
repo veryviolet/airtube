@@ -7,6 +7,7 @@ Send a screenshot from Claude Code to an existing Codex conversation. Ask for a 
 [Download for Linux x86-64](https://github.com/veryviolet/airtube/releases/latest) · [Agent instructions](skills/airtube/SKILL.md) · [Design](DESIGN.md) · [Security](SECURITY.md)
 
 <a href="https://mcprush.com/veryviolet/airtube-mcp"><img width="380" height="200" src="https://mcprush.com/badge/airtube-mcp/card.svg" alt="AirTube MCP server on MCPRush" loading="lazy" /></a>
+<a href="https://glama.ai/mcp/servers/veryviolet/airtube"><img width="380" height="200" src="https://glama.ai/mcp/servers/veryviolet/airtube/badges/card.svg" alt="AirTube MCP server on Glama" loading="lazy" /></a>
 
 ## Try it without an LLM
 
