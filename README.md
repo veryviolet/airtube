@@ -10,13 +10,26 @@ Send a screenshot from Claude Code to an existing Codex conversation. Ask for a 
 
 ## Try it without an LLM
 
-On Linux, build with current stable Rust, a C compiler and a linker:
+Choose **one** installation method on Linux.
+
+**[npm](https://www.npmjs.com/package/@veryviolet/airtube)** — prebuilt binary for Linux x86-64 with glibc. No Rust toolchain needed.
 
 ```sh
-cargo install --git https://github.com/veryviolet/airtube --tag v0.2.2 --locked airtube
+npm install -g @veryviolet/airtube
 ```
 
-Or download `airtube-linux-x86_64.tar.gz` and `SHA256SUMS` from the same release, then run:
+Use the full `@veryviolet/airtube` name. **Do not use `npx airtube`**: the unscoped npm package belongs to an unrelated project.
+
+**[crates.io](https://crates.io/crates/airtube)** — build from source with current stable Rust, a C compiler and a linker.
+
+```sh
+cargo install airtube --locked
+```
+
+<details>
+<summary>Manual installation from GitHub Releases (Linux x86-64)</summary>
+
+Download `airtube-linux-x86_64.tar.gz` and `SHA256SUMS` from the [same release](https://github.com/veryviolet/airtube/releases/latest), then run:
 
 ```sh
 grep '  airtube-linux-x86_64.tar.gz$' SHA256SUMS | sha256sum -c - &&
@@ -25,7 +38,9 @@ grep '  airtube-linux-x86_64.tar.gz$' SHA256SUMS | sha256sum -c - &&
 export PATH="$HOME/.local/bin:$PATH"
 ```
 
-The release also includes an npm-compatible Linux x86-64 archive. After verifying its checksum, run `npm install -g --ignore-scripts ./veryviolet-airtube-0.2.2.tgz`. **Do not use `npx airtube`**: that unscoped npm name belongs to an unrelated tool.
+</details>
+
+### Send your first message
 
 Use fresh local names for this example. The first command starts the daemon automatically.
 
